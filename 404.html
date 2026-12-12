@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<title>Moje Rute</title>
+<meta name="robots" content="noindex">
+<script>
+  // /demo/... i /docs/... (stari linkovi) -> /moje-rute/demo/..., sve ostalo -> /moje-rute/
+  (function () {
+    var p = location.pathname;
+    var target = /^\/(demo|docs)(\/|$)/.test(p) ? "/moje-rute" + p + location.search + location.hash : "/moje-rute/";
+    location.replace(target);
+  })();
+</script>
+<meta http-equiv="refresh" content="1; url=/moje-rute/">
+</head>
+<body style="background:#10141a;color:#fff;font-family:system-ui,sans-serif">
+<p>Preusmjeravam na <a href="/moje-rute/" style="color:#29a9f8">Moje Rute</a>…</p>
+</body>
+</html>
