@@ -2,10 +2,16 @@
 <html lang="hr">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moje Rute</title>
 <meta name="description" content="Moje Rute (My Routes): besplatna open-source PWA karta svih biciklističkih, pješačkih i planinarskih ruta.">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="Moje Rute">
-<link rel="canonical" href="https://moje-rute-app.github.io/moje-rute/">
+<meta property="og:url" content="https://moje-rute-app.github.io/">
+<meta property="og:title" content="Moje Rute">
+<meta property="og:description" content="Moje Rute (My Routes): besplatna open-source PWA karta svih biciklističkih, pješačkih i planinarskih ruta.">
+<meta property="og:locale" content="hr_HR">
+<link rel="canonical" href="https://moje-rute-app.github.io/">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -16,9 +22,37 @@
   "alternateName": ["My Routes", "Moje Rute — My Routes"]
 }
 </script>
-<meta http-equiv="refresh" content="0; url=/moje-rute/">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: #0b1220; color: #e6eefc;
+  }
+  main {
+    max-width: 560px; width: 100%; padding: 32px; border-radius: 16px;
+    background: #111b2e; border: 1px solid rgba(148, 163, 184, 0.18);
+  }
+  h1 { margin: 0 0 12px; font-size: 28px; letter-spacing: -0.02em; }
+  p { margin: 0 0 22px; line-height: 1.6; color: #b5c4de; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  a {
+    display: inline-flex; align-items: center; padding: 10px 18px; border-radius: 10px;
+    font-weight: 600; text-decoration: none; font-size: 15px;
+  }
+  .primary { background: linear-gradient(135deg, #007cc3, #29a9f8); color: #fff; }
+  .secondary { background: rgba(148, 163, 184, 0.12); color: #e6eefc; border: 1px solid rgba(148, 163, 184, 0.24); }
+</style>
 </head>
 <body>
-<p>Preusmjeravam na <a href="/moje-rute/">Moje Rute</a>…</p>
+<main>
+  <h1>Moje Rute</h1>
+  <p>Besplatna open-source PWA aplikacija za pregled svih biciklističkih, pješačkih i planinarskih GPS ruta na jednoj karti, uz heatmapu, 3D prikaz terena i statistiku — bez praćenja i bez pretplate.</p>
+  <div class="actions">
+    <a class="primary" href="/moje-rute/">Otvori Moje Rute</a>
+    <a class="secondary" href="/moje-rute/docs/">Dokumentacija</a>
+  </div>
+</main>
 </body>
 </html>
